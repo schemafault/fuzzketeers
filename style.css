@@ -90,9 +90,16 @@ footer a { padding: .3rem 0; }
 .picks [role=group] { display: flex; flex-wrap: wrap; gap: .5rem; }
 #colour button { width: 46px; padding: 0; font-size: 0; box-shadow: inset 0 0 0 2px #fff; }
 #colour button[aria-pressed=true] { box-shadow: inset 0 0 0 2px #fff, 0 0 0 4px var(--night); }
-.play #random { position: absolute; left: 50%; bottom: 1.4rem; transform: translateX(-50%); padding: 0 1.9rem; border-radius: 30px; font-size: 1.3rem; font-weight: 850; line-height: 60px; background: var(--fox); box-shadow: 0 8px 22px #26134f66; }
+.play #random { position: absolute; left: 50%; bottom: 1.4rem; transform: translateX(-50%); padding: 0 1.9rem; border-radius: 30px; font-size: 1.3rem; font-weight: 850; line-height: 60px; white-space: nowrap; background: var(--fox); box-shadow: 0 8px 22px #26134f66; }
 .play #random:active { transform: translateX(-50%) scale(.95); }
-.picks .more { margin-top: 1.4rem; }
+.else { align-content: center; min-height: 46px; padding: .3rem 1rem; border: 2px dashed #5b3cc088; border-radius: 23px; font-size: .95rem; line-height: 1.2; font-weight: 700; color: var(--grape); text-decoration: none; }
+#more { margin-top: 2.6rem; padding: 1.7rem 1.5rem; border-radius: 28px; color: #fff; background: var(--night); }
+#more h2 { margin: 0; font-size: 1.8rem; line-height: 1.05; letter-spacing: -.035em; font-weight: 900; }
+#more p { margin-top: .7rem; }
+.insets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem .8rem; margin: 1.3rem 0; }
+.insets img { width: 100%; height: auto; border-radius: 18px; }
+.insets figcaption { margin-top: .4rem; font-size: 1rem; line-height: 1.2; font-weight: 750; }
+#more .when { font-weight: 750; color: var(--custard); }
 @media (max-width: 760px) {
   .play main { grid-template-columns: 1fr; }
   #stage { height: 58svh; z-index: 1; }
@@ -100,4 +107,6 @@ footer a { padding: .3rem 0; }
   #acts { bottom: 1.4rem; }
   .play #random { bottom: -30px; }
   .picks { padding-top: 3.4rem; }
+  .insets { grid-template-columns: 1fr 1fr; }
+  #more { padding-inline: 1.1rem; scroll-margin-top: calc(58svh + 46px); }
 }
