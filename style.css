@@ -70,15 +70,15 @@ footer a { padding: .3rem 0; }
 @media (prefers-reduced-motion: reduce) { .boing { animation: none; } }
 
 .play main { display: grid; grid-template-columns: 1.25fr 1fr; min-height: 100svh; }
-#stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #9c80f2; }
+#stage { position: sticky; top: 0; height: 100svh; background: #9c80f2; }
 #toy { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
 #stage .cover { position: absolute; inset: 0; display: grid; place-items: center; background: #9c80f2; pointer-events: none; }
 #stage .cover img { width: min(80%, 60svh); height: auto; opacity: .45; }
-#stage p { position: absolute; left: 0; right: 0; bottom: 6rem; padding: 0 1.5rem; text-align: center; font-weight: 750; color: #fff; pointer-events: none; }
+#stage p { position: absolute; left: 0; right: 0; bottom: 9.6rem; padding: 0 1.5rem; text-align: center; font-weight: 750; color: #fff; pointer-events: none; }
 #details { position: absolute; left: 7rem; right: 1rem; top: 1rem; font-size: .8rem; line-height: 1.3; overflow-wrap: anywhere; color: #fff; pointer-events: none; }
 #stage.ready .cover, #stage.ready .wait, #stage.failed .wait, #stage:not(.failed) .sorry { display: none; }
 .back { position: absolute; left: 1rem; top: 1rem; }
-#acts { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: .5rem; padding: 1rem; overflow-x: auto; scrollbar-width: none; }
+#acts { position: absolute; left: 0; right: 0; bottom: 4.6rem; display: flex; gap: .5rem; padding: 1rem; overflow-x: auto; scrollbar-width: none; }
 #acts::before, #acts::after { content: ''; margin: auto; }
 .play button, .back { flex: none; font: inherit; font-weight: 750; font-size: 1rem; line-height: 46px; min-height: 46px; padding: 0 1.1rem; border: 0; border-radius: 23px; color: var(--night); background: #fff; text-decoration: none; cursor: pointer; }
 .play button[aria-pressed=true] { background: var(--custard); }
@@ -88,18 +88,14 @@ footer a { padding: .3rem 0; }
 .picks [role=group] { display: flex; flex-wrap: wrap; gap: .5rem; }
 #colour button { width: 46px; padding: 0; font-size: 0; box-shadow: inset 0 0 0 2px #fff; }
 #colour button[aria-pressed=true] { box-shadow: inset 0 0 0 2px #fff, 0 0 0 4px var(--night); }
-.play #random { margin-top: 1.8rem; color: #fff; background: var(--grape); }
+.play #random { position: absolute; left: 50%; bottom: 1.4rem; transform: translateX(-50%); padding: 0 1.9rem; border-radius: 30px; font-size: 1.3rem; font-weight: 850; line-height: 60px; background: var(--fox); box-shadow: 0 8px 22px #26134f66; }
+.play #random:active { transform: translateX(-50%) scale(.95); }
 .picks .more { margin-top: 1.4rem; }
-.fade #toy { opacity: 0; transition: opacity .4s; }
-.fade #stage.ready #toy { opacity: 1; }
-.loose #stage { position: relative; }
-.tile .picks, .tile #acts, .tile .back { display: none; }
-.tile #details { left: .4rem; right: .4rem; top: .4rem; font-size: .6rem; }
-
 @media (max-width: 760px) {
   .play main { grid-template-columns: 1fr; }
   #stage { height: 58svh; z-index: 1; }
-  .tile #stage { height: 100svh; }
-  #stage p { bottom: 4.6rem; }
-  .picks { padding-top: 1.5rem; }
+  #stage p { bottom: 6.4rem; }
+  #acts { bottom: 1.4rem; }
+  .play #random { bottom: -30px; }
+  .picks { padding-top: 3.4rem; }
 }
