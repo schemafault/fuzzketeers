@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fuzzketeers privacy policy</title>
-<meta name="description" content="How the Fuzzketeers app handles your camera, microphone and recordings.">
+<meta name="description" content="How the Fuzzketeers app handles your camera, microphone and recordings, and what this website counts.">
+<link rel="canonical" href="https://schemafault.github.io/fuzzketeers/privacy.html">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?7">
 </head>
 <body>
 <main class="wrap policy">
 <a href="./">Back to Fuzzketeers</a>
 <h1>Privacy policy</h1>
 <p>Last updated 22/12/2026</p><br>
+<p>This policy covers the Fuzzketeers app and this website. The website counts visits, as explained in <a href="#website">This website</a>. The rest is about the app.</p><br>
 <p>The app has no internet access, no accounts, no ads and no analytics. We do not receive any information about you from it.</p>
 <h2>Camera and face</h2>
 <p>When you start the camera, the app works out your expression, your head position and, if you turn it on, your shoulder and arm position. This happens on your phone, and is used only to move your character. Camera pictures and face measurements are not saved or sent anywhere, and are not used to identify you.</p>
@@ -26,12 +28,36 @@
 <p>These are stored on your phone. Uninstalling the app or clearing its data deletes them. Pictures and videos in your album stay until you delete them.</p>
 <h2>Permissions</h2>
 <p>You can refuse the camera or microphone, or turn them off later in Android settings. The rest of the app still works.</p>
+<h2 id="website">This website</h2>
+<p>We count visits to see how many people come, what they use and whether anything is broken. We do not use cookies, show ads or follow you to other websites.</p><br>
+<p>We count which pages are opened and when, the website that linked to them, and the type of browser and device, screen width, language and country or region. We also count taps on Play with a fuzzy. On the Make a fuzzy page we count whether the 3D fuzzy appeared and whether its buttons were used, but not which fuzzy you made.</p><br>
+<p>A service called GoatCounter does the counting for us and keeps the totals in Finland and Germany. It uses your internet (IP) address to work out your country and, for up to 8 hours, to tell one visit from another. It does not store the address. We keep the totals for as long as they are useful to us. The legal reason we rely on is our legitimate interest in improving the website. <a href="https://www.goatcounter.com/help/privacy">Read GoatCounter's privacy policy</a></p><br>
+<p>GitHub hosts this website, and logs visitors' IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Read GitHub's privacy statement</a></p><br>
+<p>You can opt out of the counting here. Your choice is saved in this browser only, so we know not to count it.</p>
+<p><button type="button" id="skip">Don't count my visits</button> <span id="skipped" role="status"></span></p><br>
+<p>You can also email us to object or ask about your information, or complain to your data protection authority. In the UK, that is the Information Commissioner's Office.</p>
 <h2>Age</h2>
 <p>Fuzzketeers is for people aged 13 and over.</p>
 <h2>Changes</h2>
-<p>We will update this page if the app changes how it handles information.</p>
+<p>We will update this page if the app or website changes how it handles information.</p>
 <h2>Contact</h2>
 <p><a href="mailto:magiworksdev@gmail.com">magiworksdev@gmail.com</a></p>
 </main>
+<script data-goatcounter="https://fuzzketeers.goatcounter.com/count" src="count.js" defer></script>
+<script>
+// count.js leaves out any browser with this setting.
+const skip = document.getElementById('skip'),
+  show = () => {
+    const off = localStorage.getItem('skipgc') === 't';
+    skip.textContent = off ? 'Count my visits' : "Don't count my visits";
+    document.getElementById('skipped').textContent = off ? 'Your visits are not counted.' : '';
+  };
+skip.onclick = () => {
+  if (localStorage.getItem('skipgc') === 't') localStorage.removeItem('skipgc');
+  else localStorage.setItem('skipgc', 't');
+  show();
+};
+show();
+</script>
 </body>
 </html>
