@@ -71,12 +71,12 @@ footer a { padding: .3rem 0; }
 
 .play main { display: grid; grid-template-columns: 1.25fr 1fr; min-height: 100svh; }
 #stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #9c80f2; }
-#toy { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .4s; touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
-#stage img { position: absolute; inset: 0; margin: auto; width: min(80%, 60svh); height: auto; opacity: .45; pointer-events: none; }
+#toy { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
+#stage .cover { position: absolute; inset: 0; display: grid; place-items: center; background: #9c80f2; pointer-events: none; }
+#stage .cover img { width: min(80%, 60svh); height: auto; opacity: .45; }
 #stage p { position: absolute; left: 0; right: 0; bottom: 6rem; padding: 0 1.5rem; text-align: center; font-weight: 750; color: #fff; pointer-events: none; }
 #details { position: absolute; left: 7rem; right: 1rem; top: 1rem; font-size: .8rem; line-height: 1.3; overflow-wrap: anywhere; color: #fff; pointer-events: none; }
-#stage.ready #toy { opacity: 1; }
-#stage.ready img, #stage.ready .wait, #stage.failed .wait, #stage:not(.failed) .sorry { display: none; }
+#stage.ready .cover, #stage.ready .wait, #stage.failed .wait, #stage:not(.failed) .sorry { display: none; }
 .back { position: absolute; left: 1rem; top: 1rem; }
 #acts { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: .5rem; padding: 1rem; overflow-x: auto; scrollbar-width: none; }
 #acts::before, #acts::after { content: ''; margin: auto; }
@@ -90,9 +90,16 @@ footer a { padding: .3rem 0; }
 #colour button[aria-pressed=true] { box-shadow: inset 0 0 0 2px #fff, 0 0 0 4px var(--night); }
 .play #random { margin-top: 1.8rem; color: #fff; background: var(--grape); }
 .picks .more { margin-top: 1.4rem; }
+.fade #toy { opacity: 0; transition: opacity .4s; }
+.fade #stage.ready #toy { opacity: 1; }
+.loose #stage { position: relative; }
+.tile .picks, .tile #acts, .tile .back { display: none; }
+.tile #details { left: .4rem; right: .4rem; top: .4rem; font-size: .6rem; }
+
 @media (max-width: 760px) {
   .play main { grid-template-columns: 1fr; }
   #stage { height: 58svh; z-index: 1; }
+  .tile #stage { height: 100svh; }
   #stage p { bottom: 4.6rem; }
   .picks { padding-top: 1.5rem; }
 }
