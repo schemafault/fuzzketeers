@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://fuzzketeers.goatcounter.com; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5b3cc0">
+<title>Fuzzketeers stats</title>
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css?7">
+<link rel="stylesheet" href="stats.css">
+</head>
+<body>
+<header><div class="wrap"><h1>Visitor stats</h1><p id="updated" role="status"></p></div></header>
+<main class="wrap">
+<form id="ask" hidden>
+ <h2>Add your key</h2>
+ <p>Paste a GoatCounter key that can only read statistics. It is saved in this browser and sent only to GoatCounter.</p>
+ <label for="key">Key</label>
+ <input id="key" type="password" autocomplete="off" required>
+ <button>Show my stats</button>
+</form>
+<p id="problem" role="alert" hidden></p>
+<div id="stats" hidden>
+ <div id="spans" role="group" aria-label="Page visits. Choose a period">
+  <button type="button" value="1"><span>Today</span><b></b></button>
+  <button type="button" value="7"><span>7 days</span><b></b></button>
+  <button type="button" value="30"><span>30 days</span><b></b></button>
+ </div>
+ <p id="toy"></p>
+ <section>
+  <h2>Page visits</h2>
+  <p id="reading" aria-live="polite"></p>
+  <div id="chart" tabindex="0" role="group" aria-label="Page visits chart. Use the left and right arrow keys to read each bar."></div>
+  <div id="ends"><span></span><span></span></div>
+  <details><summary>Show as a table</summary><table><thead><tr><th>When</th><th>Visits</th></tr></thead><tbody id="table"></tbody></table></details>
+ </section>
+ <section><h2>What people did</h2><ul id="did"></ul></section>
+ <section><h2>Where they came from</h2><ul id="toprefs"></ul></section>
+ <section><h2>Countries</h2><ul id="locations"></ul></section>
+ <section><h2>Phones and computers</h2><ul id="systems"></ul></section>
+ <p class="note">Each person counts once per page, so someone who opens two pages adds two visits. People who opted out are not counted.</p>
+ <button type="button" id="forget">Forget my key</button>
+</div>
+</main>
+<script src="stats.js"></script>
+</body>
+</html>
