@@ -46,3 +46,5 @@ gameButton.onclick = () => {
   gameButton.textContent = loud ? 'Stop' : 'Play with sound';
   runGame(loud);
 };
+
+if (location.search === '?check') document.querySelector('.try').search = '?check';
