@@ -16,6 +16,8 @@ section p { max-width: 34rem; margin-top: 1.1rem; }
 .words h1 img { width: min(560px, 118%); max-width: none; height: auto; filter: brightness(1.12) drop-shadow(0 6px 12px #1c0a4a99); }
 .words p { font-size: clamp(1.3rem, 2.3vw, 1.75rem); line-height: 1.3; font-weight: 600; letter-spacing: -.015em; margin: 1.6rem 0 1rem; max-width: 24ch; }
 .words .soon { font-size: 1.125rem; font-weight: 700; color: var(--custard); letter-spacing: 0; margin: 0; }
+.try { display: inline-block; margin: .4rem 0 1.2rem; padding: 0 1.9rem; border-radius: 30px; font-size: 1.3rem; font-weight: 850; line-height: 60px; color: var(--night); background: var(--fox); text-decoration: none; box-shadow: 0 8px 22px #1c0a4a66; }
+.try:active { transform: scale(.95); }
 .pip { position: relative; align-self: end; }
 .pip img { width: 100%; height: auto; }
 .faces { position: absolute; z-index: 3; bottom: 1.2rem; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
