@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuzzketeers</title>
+<meta name="description" content="Be a furry 3D character that moves with your face. Record it, share it, play. Coming soon to Android.">
+<meta property="og:title" content="Fuzzketeers">
+<meta property="og:description" content="Be a furry 3D character that moves with your face. Record it, share it, play. Coming soon to Android.">
+<meta property="og:image" content="https://schemafault.github.io/fuzzketeers/img/banner.jpg">
+<meta property="og:url" content="https://schemafault.github.io/fuzzketeers/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+ <div class="words">
+  <h1><img src="img/logo.webp" width="800" height="110" alt="Fuzzketeers"></h1>
+  <p>Furry 3D characters that pull the same face you do.</p>
+  <p class="soon">Coming soon to Android</p>
+ </div>
+ <div class="pip">
+  <img id="pip" src="img/pip-blep.webp" width="1000" height="1000" alt="Pip the fox">
+  <div class="faces" role="group" aria-label="Change Pip’s face">
+    <button type="button" data-face="blep" aria-pressed="true">Blep</button>
+    <button type="button" data-face="laugh" aria-pressed="false">Laugh</button>
+    <button type="button" data-face="wink" aria-pressed="false">Wink</button>
+    <button type="button" data-face="surprise" aria-pressed="false">Surprise</button>
+    <button type="button" data-face="angry" aria-pressed="false">Angry</button>
+    <button type="button" data-face="sad" aria-pressed="false">Sad</button>
+  </div>
+ </div>
+</div>
+<svg class="fur" viewBox="0 0 1600 70" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 0V12Q2 31 8 44Q8 28 10 12V12Q11 40 11 59Q16 36 17 12V12Q19 40 13 58Q23 35 25 12V12Q27 29 23 41Q33 26 35 12V12Q37 47 34 70Q43 42 45 12V12Q47 43 58 63Q53 38 54 12V12Q57 37 69 54Q64 33 66 12V12Q67 48 66 70Q72 42 73 12V12Q75 30 74 43Q80 27 81 12V12Q84 32 90 45Q92 29 95 12V12Q97 37 102 53Q105 32 107 12V12Q109 29 106 40Q113 26 115 12V12Q117 38 117 55Q125 34 127 12V12Q129 38 129 56Q136 34 139 12V12Q141 44 141 66Q149 39 152 12V12Q154 40 165 59Q161 36 164 12V12Q166 35 179 50Q174 31 176 12V12Q178 38 185 55Q183 33 184 12V12Q186 39 180 58Q191 35 193 12V12Q195 46 200 69Q203 40 205 12V12Q208 35 216 51Q216 31 219 12V12Q221 42 224 61Q228 37 231 12V12Q233 50 237 70Q242 44 244 12V12Q247 29 254 40Q254 26 257 12V12Q259 51 269 70Q267 45 269 12V12Q271 37 277 53Q276 33 278 12V12Q280 39 276 56Q284 34 285 12V12Q287 29 294 40Q292 26 293 12V12Q295 34 295 48Q300 30 301 12V12Q304 30 307 41Q313 27 315 12V12Q318 49 327 70Q324 43 327 12V12Q330 34 332 49Q338 31 341 12V12Q343 49 354 70Q349 43 351 12V12Q352 32 350 45Q357 29 359 12V12Q361 39 365 57Q366 35 368 12V12Q369 28 371 38Q375 25 377 12V12Q379 41 390 61Q385 36 387 12V12Q389 40 395 59Q397 35 399 12V12Q402 29 413 40Q409 26 412 12V12Q414 49 424 70Q422 42 425 12V12Q427 37 423 54Q433 33 435 12V12Q437 29 433 40Q445 26 447 12V12Q449 31 449 44Q454 28 456 12V12Q457 28 453 38Q462 25 463 12V12Q465 36 459 53Q469 32 471 12V12Q474 42 472 63Q482 37 485 12V12Q487 36 487 52Q492 32 494 12V12Q496 48 507 70Q500 42 502 12V12Q504 39 500 57Q511 35 513 12V12Q514 36 512 52Q519 32 520 12V12Q523 31 519 44Q531 28 534 12V12Q537 40 535 59Q546 36 549 12V12Q551 28 555 39Q558 26 560 12V12Q563 48 571 70Q572 42 575 12V12Q577 36 573 53Q582 32 584 12V12Q587 40 596 59Q595 36 597 12V12Q599 33 608 47Q605 29 607 12V12Q610 48 620 70Q619 42 622 12V12Q624 45 624 68Q633 40 635 12V12Q637 36 632 52Q644 32 646 12V12Q648 34 646 49Q652 31 654 12V12Q656 51 659 70Q664 44 666 12V12Q669 51 682 70Q678 45 681 12V12Q683 33 681 47Q689 29 691 12V12Q692 33 697 46Q697 29 699 12V12Q702 48 706 70Q710 42 713 12V12Q716 47 712 70Q723 41 726 12V12Q728 49 737 70Q735 43 738 12V12Q740 39 739 57Q748 35 751 12V12Q754 36 763 51Q761 32 764 12V12Q767 37 770 54Q776 33 779 12V12Q782 45 780 67Q791 39 794 12V12Q795 31 805 44Q800 28 802 12V12Q804 31 814 44Q812 28 815 12V12Q818 43 820 64Q827 38 830 12V12Q832 31 827 43Q839 28 841 12V12Q844 43 849 64Q853 38 856 12V12Q859 38 870 55Q868 34 870 12V12Q873 33 873 46Q881 29 884 12V12Q886 33 890 48Q892 30 893 12V12Q895 38 891 55Q901 33 902 12V12Q905 36 909 52Q914 32 917 12V12Q919 49 921 70Q926 43 928 12V12Q931 40 936 58Q940 35 943 12V12Q945 28 947 39Q952 25 954 12V12Q956 28 964 38Q961 25 962 12V12Q964 39 971 57Q969 34 971 12V12Q973 35 977 51Q980 32 982 12V12Q985 46 981 69Q991 41 994 12V12Q996 34 995 48Q1003 30 1005 12V12Q1008 40 1013 58Q1016 35 1018 12V12Q1021 49 1024 70Q1029 43 1031 12V12Q1034 40 1038 58Q1041 35 1043 12V12Q1046 38 1050 56Q1053 34 1056 12V12Q1058 50 1065 70Q1065 44 1067 12V12Q1069 50 1069 70Q1078 44 1081 12V12Q1083 50 1093 70Q1090 44 1092 12V12Q1094 31 1095 43Q1099 27 1100 12V12Q1102 33 1096 48Q1106 30 1108 12V12Q1110 46 1121 69Q1118 41 1120 12V12Q1122 45 1127 67Q1127 39 1128 12V12Q1130 49 1141 70Q1135 43 1137 12V12Q1138 50 1139 70Q1144 44 1145 12V12Q1148 51 1157 70Q1154 45 1156 12V12Q1158 38 1161 55Q1163 34 1165 12V12Q1166 32 1166 46Q1172 29 1174 12V12Q1177 28 1182 39Q1184 25 1187 12V12Q1189 28 1189 39Q1195 25 1198 12V12Q1200 40 1196 58Q1207 35 1210 12V12Q1213 47 1225 70Q1221 41 1224 12V12Q1226 34 1220 49Q1231 30 1232 12V12Q1235 34 1232 49Q1243 30 1245 12V12Q1248 49 1256 70Q1254 43 1256 12V12Q1258 31 1268 44Q1263 28 1265 12V12Q1267 44 1263 66Q1274 39 1277 12V12Q1278 44 1279 66Q1282 39 1284 12V12Q1285 50 1290 70Q1290 44 1292 12V12Q1294 30 1305 41Q1302 27 1305 12V12Q1306 48 1308 70Q1311 42 1312 12V12Q1314 41 1325 60Q1320 36 1322 12V12Q1324 31 1327 43Q1330 28 1331 12V12Q1333 30 1330 42Q1338 27 1340 12V12Q1342 32 1341 46Q1346 29 1348 12V12Q1350 46 1349 68Q1355 40 1357 12V12Q1359 32 1360 45Q1366 29 1368 12V12Q1370 34 1363 48Q1374 30 1375 12V12Q1378 41 1376 60Q1386 36 1388 12V12Q1390 50 1386 70Q1397 44 1399 12V12Q1402 38 1406 55Q1410 34 1412 12V12Q1415 37 1419 54Q1423 33 1426 12V12Q1429 51 1430 70Q1436 45 1439 12V12Q1441 45 1448 66Q1450 39 1452 12V12Q1454 36 1449 52Q1460 32 1463 12V12Q1464 29 1471 41Q1469 26 1471 12V12Q1472 32 1468 45Q1478 28 1480 12V12Q1482 48 1490 70Q1491 42 1493 12V12Q1495 33 1494 48Q1501 30 1503 12V12Q1505 31 1507 44Q1511 28 1513 12V12Q1515 51 1526 70Q1521 44 1522 12V12Q1525 33 1536 48Q1531 30 1534 12V12Q1536 36 1530 52Q1541 32 1543 12V12Q1545 39 1548 57Q1551 34 1553 12V12Q1555 40 1549 58Q1560 35 1562 12V12Q1564 30 1565 42Q1569 27 1571 12V12Q1572 28 1571 39Q1577 25 1578 12V12Q1580 42 1583 61Q1585 37 1587 12V12Q1590 43 1598 64Q1598 38 1600 12V0Z"/></svg>
+</header>
+<main>
+<section class="cast">
+ <div class="wrap">
+  <h2>Pick a fuzzy, then change everything</h2>
+  <p>Choose from a whole crew of animals. Swap the ears, grow the fur, add horns, mix the colours and find an outfit. Then give your fuzzy a voice: a robot, a bear, a ghost or a giant.</p>
+ </div>
+ <ul class="line wrap">
+  <li><img src="img/nibs.webp" width="420" height="697" alt="" loading="lazy"><span>Nibs</span></li>
+  <li><img src="img/jack.webp" width="420" height="696" alt="" loading="lazy"><span>Jack</span></li>
+  <li><img src="img/nyx.webp" width="420" height="675" alt="" loading="lazy"><span>Nyx</span></li>
+  <li><img src="img/pip.webp" width="420" height="704" alt="" loading="lazy"><span>Pip</span></li>
+  <li><img src="img/bao.webp" width="420" height="699" alt="" loading="lazy"><span>Bao</span></li>
+  <li><img src="img/tango.webp" width="420" height="634" alt="" loading="lazy"><span>Tango</span></li>
+ </ul>
+</section>
+<section class="worlds">
+ <div class="wrap">
+  <h2>Seven little worlds to visit</h2>
+  <p>Put your fuzzy by the campfire or up on a cloud, press record and say your piece. Share the video with whoever needs it.</p>
+ </div>
+ <ul class="strip" tabindex="0" aria-label="The seven worlds">
+  <li><img src="img/meadow.webp" width="1100" height="825" alt="A fuzzy waving in the meadow world" loading="lazy"><span>Meadow</span></li>
+  <li><img src="img/campfire.webp" width="1100" height="825" alt="A fuzzy waving in the campfire world" loading="lazy"><span>Campfire</span></li>
+  <li><img src="img/cloud-land.webp" width="1100" height="825" alt="A fuzzy waving in the cloud land world" loading="lazy"><span>Cloud land</span></li>
+  <li><img src="img/cosy-den.webp" width="1100" height="825" alt="A fuzzy waving in the cosy den world" loading="lazy"><span>Cosy den</span></li>
+  <li><img src="img/seaside.webp" width="1100" height="825" alt="A fuzzy waving in the seaside world" loading="lazy"><span>Seaside</span></li>
+  <li><img src="img/mushroom-wood.webp" width="1100" height="825" alt="A fuzzy waving in the mushroom wood world" loading="lazy"><span>Mushroom wood</span></li>
+  <li><img src="img/snow-cabin.webp" width="1100" height="825" alt="A fuzzy waving in the snow cabin world" loading="lazy"><span>Snow cabin</span></li>
+ </ul>
+</section>
+<section class="snack">
+ <div class="wrap">
+  <div>
+   <h2>Tilt your head, catch the snacks</h2>
+   <p>Snack Catch is a game you play with your face. Doughnuts are good. Chillies are hot. Fireballs are worse, and the seagull has no manners at all. Finish with a score card to show off.</p>
+  </div>
+  <img src="img/score-card.webp" width="900" height="1125" alt="A score card with a cheering panda and a score in furry numbers" loading="lazy">
+ </div>
+</section>
+<section class="private">
+ <div class="wrap">
+  <h2>Your face stays on your phone</h2>
+  <p>The app has no internet access, no accounts and no ads. Your camera picture is never saved, and only your fuzzy appears in the video. <a href="privacy.html">Read the privacy policy</a></p>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><a href="mailto:magiworksdev@gmail.com">magiworksdev@gmail.com</a><a href="privacy.html">Privacy policy</a><span>For ages 13 and over</span></div></footer>
+<script src="faces.js"></script>
+</body>
+</html>
