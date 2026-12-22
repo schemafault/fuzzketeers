@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a fuzzy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="play">
+<main>
+<div id="stage">
+ <canvas id="toy" tabindex="0" role="img" aria-label="Your fuzzy. Drag sideways or use the arrow keys to turn it."></canvas>
+ <img src="img/pip-blep.webp" width="1000" height="1000" alt="">
+ <p class="wait" role="status">Brushing the fur…</p>
+ <p class="sorry">This browser can’t draw the fuzzy. Try another browser or a newer phone.</p>
+ <a class="back" href="./">Back</a>
+ <div id="acts" role="group" aria-label="Things to do"></div>
+</div>
+<div class="picks">
+ <h1>Make a fuzzy</h1>
+ <p>Drag to turn it round. Tap it for a reaction.</p>
+ <h2>Animal</h2><div id="animal" role="group" aria-label="Animal"></div>
+ <h2>Colours</h2><div id="colour" role="group" aria-label="Colours"></div>
+ <h2>Outfit</h2><div id="outfit" role="group" aria-label="Outfit"></div>
+ <h2>Hat</h2><div id="hat" role="group" aria-label="Hat"></div>
+ <button type="button" id="random">Surprise me</button>
+ <p class="more">The app has far more to change, and your fuzzy moves with your face. Coming soon to Android.</p>
+</div>
+</main>
+<script src="play.js" defer></script>
+</body>
+</html>

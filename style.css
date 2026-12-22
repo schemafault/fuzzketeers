@@ -68,3 +68,30 @@ footer a { padding: .3rem 0; }
   .private { padding: 4.5rem 0; }
 }
 @media (prefers-reduced-motion: reduce) { .boing { animation: none; } }
+
+.play main { display: grid; grid-template-columns: 1.25fr 1fr; min-height: 100svh; }
+#stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #9c80f2; }
+#toy { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .4s; touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
+#stage img { position: absolute; inset: 0; margin: auto; width: min(80%, 60svh); height: auto; opacity: .45; pointer-events: none; }
+#stage p { position: absolute; left: 0; right: 0; bottom: 6rem; padding: 0 1.5rem; text-align: center; font-weight: 750; color: #fff; pointer-events: none; }
+#stage.ready #toy { opacity: 1; }
+#stage.ready img, #stage.ready .wait, #stage.failed .wait, #stage:not(.failed) .sorry { display: none; }
+.back { position: absolute; left: 1rem; top: 1rem; }
+#acts { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: .5rem; padding: 1rem; overflow-x: auto; scrollbar-width: none; }
+#acts::before, #acts::after { content: ''; margin: auto; }
+.play button, .back { flex: none; font: inherit; font-weight: 750; font-size: 1rem; line-height: 46px; min-height: 46px; padding: 0 1.1rem; border: 0; border-radius: 23px; color: var(--night); background: #fff; text-decoration: none; cursor: pointer; }
+.play button[aria-pressed=true] { background: var(--custard); }
+.picks { padding: 2.5rem clamp(1.25rem, 3vw, 3rem) 3rem; }
+.picks h1 { font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1; letter-spacing: -.045em; font-weight: 900; }
+.picks h2 { font-size: 1.15rem; line-height: 1.2; letter-spacing: -.01em; font-weight: 800; margin: 1.6rem 0 .6rem; }
+.picks [role=group] { display: flex; flex-wrap: wrap; gap: .5rem; }
+#colour button { width: 46px; padding: 0; font-size: 0; box-shadow: inset 0 0 0 2px #fff; }
+#colour button[aria-pressed=true] { box-shadow: inset 0 0 0 2px #fff, 0 0 0 4px var(--night); }
+.play #random { margin-top: 1.8rem; color: #fff; background: var(--grape); }
+.picks .more { margin-top: 1.4rem; }
+@media (max-width: 760px) {
+  .play main { grid-template-columns: 1fr; }
+  #stage { height: 58svh; z-index: 1; }
+  #stage p { bottom: 4.6rem; }
+  .picks { padding-top: 1.5rem; }
+}
