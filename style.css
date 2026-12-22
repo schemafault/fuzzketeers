@@ -19,7 +19,7 @@ section p { max-width: 34rem; margin-top: 1.1rem; }
 .pip { position: relative; align-self: end; }
 .pip img { width: 100%; height: auto; }
 .faces { position: absolute; z-index: 3; bottom: 1.2rem; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
-.faces button, .dance button { font: inherit; font-weight: 750; font-size: 1rem; min-height: 46px; padding: 0 1.1rem; border: 0; border-radius: 23px; color: var(--night); background: #fff; cursor: pointer; }
+.faces button, .dance button, .game button { font: inherit; font-weight: 750; font-size: 1rem; min-height: 46px; padding: 0 1.1rem; border: 0; border-radius: 23px; color: var(--night); background: #fff; cursor: pointer; }
 .faces button[aria-pressed=true] { background: var(--custard); }
 .boing { animation: boing .42s cubic-bezier(.3, 1.6, .5, 1); transform-origin: 50% 100%; }
 @keyframes boing { 0% { transform: scale(1.05, .92); } 45% { transform: scale(.98, 1.03); } }
@@ -38,7 +38,10 @@ section p { max-width: 34rem; margin-top: 1.1rem; }
 
 .snack { background: var(--custard); }
 .snack .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 4rem; align-items: center; padding-block: 6rem; }
-.snack img { width: min(420px, 100%); height: auto; justify-self: center; transform: rotate(4deg); border-radius: 26px; box-shadow: 0 26px 50px #6b430066; }
+.game { position: relative; width: min(470px, 100%); justify-self: center; padding: 1rem 0; }
+.game img { position: absolute; left: 0; top: 24%; width: 58%; height: auto; transform: rotate(-9deg); border-radius: 5%/4%; box-shadow: 0 18px 36px #6b430055; }
+.game video { position: relative; display: block; width: 64%; height: auto; margin-left: auto; border: 9px solid #17131f; border-radius: 38px; background: #a58fe6; box-shadow: 0 26px 50px #6b430066; }
+.game button { position: absolute; right: 32%; bottom: 2.6rem; transform: translateX(50%); white-space: nowrap; }
 
 .private { padding: 6.5rem 0; }
 .private a { font-weight: 750; }

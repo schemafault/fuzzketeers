@@ -12,20 +12,37 @@ for (const b of buttons)
     pip.classList.add('boing');
   };
 
-// The dance plays while it is on screen, unless it has been paused or the visitor prefers less motion.
+// Each video plays while it is on screen, unless it has been stopped or the visitor prefers less motion.
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function whileSeen(video) {
+  let wanted = !still;
+  new IntersectionObserver(
+    ([seen]) => {
+      if (!seen.isIntersecting) video.pause();
+      else if (wanted) video.play().catch(() => {});
+    },
+    { threshold: 0.25 },
+  ).observe(video);
+  return on => {
+    wanted = on;
+    if (on) video.play().catch(() => {});
+    else video.pause();
+  };
+}
 const dance = document.getElementById('dance'),
-  toggle = document.getElementById('danceButton');
-let wanted = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-dance.onplay = dance.onpause = () => (toggle.textContent = dance.paused ? 'Play' : 'Pause');
-toggle.onclick = () => {
-  wanted = dance.paused;
-  if (wanted) dance.play().catch(() => {});
-  else dance.pause();
+  danceButton = document.getElementById('danceButton'),
+  runDance = whileSeen(dance);
+dance.onplay = dance.onpause = () => (danceButton.textContent = dance.paused ? 'Play' : 'Pause');
+danceButton.onclick = () => runDance(dance.paused);
+
+// The game starts silent, as browsers ask for a tap before any sound. The tap starts it again from the top.
+const game = document.getElementById('game'),
+  gameButton = document.getElementById('gameButton'),
+  runGame = whileSeen(game);
+gameButton.onclick = () => {
+  const loud = game.muted;
+  game.muted = !loud;
+  if (loud) game.currentTime = 0;
+  gameButton.textContent = loud ? 'Stop' : 'Play with sound';
+  runGame(loud);
 };
-new IntersectionObserver(
-  ([seen]) => {
-    if (!seen.isIntersecting) dance.pause();
-    else if (wanted) dance.play().catch(() => {});
-  },
-  { threshold: 0.25 },
-).observe(dance);
