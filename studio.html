@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Fuzzy studio mock-up</title>
+<meta name="claude:search" content="A layout mock-up of a desktop character studio with a live furry 3D character. Change its animal, colours, outfit, motion, lighting and wind, move the camera and save a picture. Purple stage with a tabbed control panel.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<main id="stage">
+ <canvas id="toy" tabindex="0" role="img" aria-label="Your fuzzy. Drag sideways or use the arrow keys to turn it. Scroll to zoom."></canvas>
+ <p class="wait" role="status">Brushing the fur…</p>
+ <p class="sorry">This browser can’t draw the fuzzy.</p>
+ <small id="details"></small>
+ <div class="bar top">
+  <a class="back" href="./">Back</a>
+  <button type="button" id="save">Save picture</button>
+ </div>
+ <div class="bar bottom">
+  <div class="switch" id="view" role="group" aria-label="Camera"></div>
+  <div class="switch" id="angle" role="group" aria-label="Angle"></div>
+  <div class="switch" role="group" aria-label="Zoom">
+   <button type="button" id="out" aria-label="Zoom out">−</button>
+   <button type="button" id="in" aria-label="Zoom in">+</button>
+  </div>
+ </div>
+</main>
+
+<aside>
+ <h1>Fuzzy studio</h1>
+ <div class="tabs" role="tablist" aria-label="Controls">
+  <button type="button" role="tab" id="tab-fuzzy" aria-controls="fuzzy">Fuzzy</button>
+  <button type="button" role="tab" id="tab-moves" aria-controls="moves">Moves</button>
+  <button type="button" role="tab" id="tab-light" aria-controls="light">Light</button>
+  <button type="button" role="tab" id="tab-weather" aria-controls="weather">Weather</button>
+ </div>
+
+ <section id="fuzzy" role="tabpanel" aria-labelledby="tab-fuzzy">
+  <h2>Animal</h2><div class="chips" id="animal" role="group" aria-label="Animal"><span class="else">+12 in the app</span></div>
+  <h2>Colours</h2><div class="chips" id="colour" role="group" aria-label="Colours"><span class="else">Any colour in the app</span></div>
+  <h2>Outfit</h2><div class="chips" id="outfit" role="group" aria-label="Outfit"><span class="else">More in the app</span></div>
+  <h2>Hat</h2><div class="chips" id="hat" role="group" aria-label="Hat"><span class="else">+5 in the app</span></div>
+ </section>
+
+ <section id="moves" role="tabpanel" aria-labelledby="tab-moves">
+  <h2>Motion</h2><div class="chips" id="motion" role="group" aria-label="Motion"></div>
+  <h2>Mood</h2><div class="chips" id="mood" role="group" aria-label="Mood"></div>
+  <h2>Quick reactions</h2><div class="chips" id="acts" role="group" aria-label="Quick reactions"></div>
+ </section>
+
+ <section id="light" role="tabpanel" aria-labelledby="tab-light">
+  <h2>Lighting</h2><div class="chips" id="lighting" role="group" aria-label="Lighting"></div>
+  <h2>Backdrop</h2><div class="chips" id="scene" role="group" aria-label="Backdrop"></div>
+  <h2>Backdrop colour</h2><div class="chips" id="backdrop" role="group" aria-label="Backdrop colour"></div>
+  <h2>Fur detail</h2><div class="chips" id="quality" role="group" aria-label="Fur detail"></div>
+  <p>Higher settings need a faster computer.</p>
+ </section>
+
+ <section id="weather" role="tabpanel" aria-labelledby="tab-weather">
+  <h2><label for="wind">Wind strength</label></h2><input type="range" id="wind" min="0" max="100" value="0">
+  <h2>Blowing from</h2><div class="chips" id="from" role="group" aria-label="Blowing from"></div>
+  <h2>Not built yet</h2>
+  <div class="chips"><button type="button" disabled>Static charge</button><button type="button" disabled>Rain and wet fur</button></div>
+ </section>
+
+ <button type="button" id="random">Surprise me</button>
+</aside>
+
+<dialog id="picture" aria-label="Your picture">
+ <img alt="Your fuzzy">
+ <form method="dialog"><a download="my-fuzzy.png">Download</a><button>Close</button></form>
+</dialog>
+<script src="studio.js" defer></script>
+</body>
+</html>
